@@ -1,0 +1,7 @@
+The line is the router's own excuse for dropping the connection at the worst
+possible moment — mid job interview. The laugh comes from the swerve: the
+reader expects a technical excuse (interference, overheating, a firmware
+update), but the router confesses it quit on purpose because it couldn't
+stand hearing the candidate call himself a team player one more time. The
+router sounds like an exhausted flatmate, not an error message, and the joke
+needs no setup beyond the interview itself.
